@@ -1,5 +1,5 @@
 {
- "key": "d64dd247",
+ "key": "57efba88",
  "stars": 26,
  "contributions": 103,
  "repos": 17,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
