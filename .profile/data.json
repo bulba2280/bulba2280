@@ -1,9 +1,9 @@
 {
- "key": "ebe48b16",
+ "key": "7f801fb6",
  "stars": 27,
  "contributions": 113,
  "repos": 18,
- "followers": 6,
+ "followers": 7,
  "languages": [
   [
    "C",
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
