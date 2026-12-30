@@ -1,17 +1,17 @@
 {
- "key": "e9afea1b",
+ "key": "7cec9a28",
  "stars": 27,
- "contributions": 109,
+ "contributions": 116,
  "repos": 18,
  "followers": 6,
  "languages": [
   [
    "C",
-   135336
+   167567
   ],
   [
    "JavaScript",
-   79387
+   116690
   ],
   [
    "C#",
@@ -104,7 +104,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 26,
     "today": false
    }
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 5,
     "day": 30,
     "today": true
    },
@@ -136,14 +136,14 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [
   {
    "name": "zime",
    "url": "https://github.com/bulba2280/zime",
-   "text": "A small compiled language with Lua-like syntax. It transpiles to C and is built with a native compiler.",
+   "text": "Zime is a small compiled language with Go-like syntax and C23 semantics. :3",
    "fork": false,
    "stars": 1,
    "language": "C",
@@ -235,7 +235,7 @@
   {
    "name": "zime",
    "url": "https://github.com/bulba2280/zime",
-   "text": "A small compiled language with Lua-like syntax. It transpiles to C and is built with a native compiler.",
+   "text": "Zime is a small compiled language with Go-like syntax and C23 semantics. :3",
    "fork": false,
    "stars": 1,
    "language": "C",
